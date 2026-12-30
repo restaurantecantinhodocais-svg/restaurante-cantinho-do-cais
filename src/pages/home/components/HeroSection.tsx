@@ -44,14 +44,14 @@ export default function HeroSection() {
   return (
     <section
       id="hero"
-      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-amber-50/50 pt-24 pb-12 md:py-0"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-[#8cb4e2] pt-24 pb-12 md:py-0"
     >
       {/* Background Image */}
       <div className="absolute inset-0 flex items-center justify-center">
         <img
           src="/cantinho-do-cais-home.webp"
           alt="Cantinho do Cais - Restaurante em São Brás, Açores"
-          className="w-full h-full object-contain md:object-cover object-center bg-amber-50/50"
+          className="w-full h-full object-contain md:object-cover object-center"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/40 to-black/70" />
         <div className="absolute inset-0 bg-gradient-to-r from-black/30 to-transparent" />
@@ -62,7 +62,7 @@ export default function HeroSection() {
         
         {/* =========================================
             BLOCO SUPERIOR: Título, Data e Texto
-            Puxado para CIMA no mobile (-mt-24)
+            Puxado para CIMA no mobile (-mt-14)
             ========================================= */}
         <div className="-mt-14 md:mt-0">
           {/* Title */}
@@ -89,7 +89,7 @@ export default function HeroSection() {
 
         {/* =========================================
             BLOCO INFERIOR: Idiomas e CTAs
-            Empurrado para BAIXO no mobile (mt-32)
+            Empurrado para BAIXO no mobile (mt-40)
             ========================================= */}
         <div className="mt-40 md:mt-0">
           {/* Language Buttons — visible above CTAs */}
